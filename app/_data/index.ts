@@ -113,7 +113,7 @@ export const projects = [
 
 ];
 
-export const skills = ['/HTML5.svg', "/CSS3.svg", '/JavaScript.svg', '/ts.svg', '/React.svg', '/next.svg', '/Redux.svg', '/vsc.svg', '/MaterialUI.svg', '/supabase.svg', '/Git.svg', '/GitHub.svg', '/tail.svg', '/Bootstrap.svg', '/shadcn.svg', '/Vite.js.svg'];
+export const skills = ['/HTML5.svg', "/CSS3.svg", '/JavaScript.svg', '/ts.svg', '/React.svg', '/next.svg', '/Redux.svg', '/vsc.svg', '/MaterialUI.svg', '/supabase.svg', '/Git.svg', '/GitHub.svg', '/tail.svg', '/Bootstrap.svg', '/shadcn.svg', '/Vite.js.svg','/nestjs.svg','/expressjs.svg','/graphql.svg'];
 
 export const workExperience = [
     {
@@ -124,8 +124,8 @@ export const workExperience = [
     },
     {
         id: 2,
-        title: "IEEE volunteer - Frontend commit ",
-        desc: "Developed differnt projects, led a team of beginner developers in building a web project. ",
+        title: "ITI - Intensive Training Program (ITP) ",
+        desc: "A focused six-months internship program in MEARN Full-stack web development track. ",
         thumbnail: "/exp4.svg",
     },
     {
@@ -135,7 +135,7 @@ export const workExperience = [
         thumbnail: "/exp3.svg",
     }, {
         id: 4,
-        title: "CCIC - FrontEnd training",
+        title: "CCIC - Frontend training",
         desc: "Developed ReactJS applications using Bootstrap for responsive design, while strengthening core skills in HTML5, CSS3, and JS.",
         thumbnail: "/exp2.svg",
     },
