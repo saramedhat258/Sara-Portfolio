@@ -26,12 +26,11 @@ function Hero() {
             </div>
             <div className="flex justify-center relative sm:mb-5 z-10">
                 <div className="max-w-[89vw] md:max-w-2xl lg:max-w-[60vw] flex flex-col justify-center items-center">
-                    <p className="text-sm uppercase tracking-wide">Dynamic Web Magic with Next.js</p>
                     <TextGenerateEffect
                         words="Transforming ideas into seamless web solutions."
-                        className="sm:text-[40px] text-3xl lg:text-6xl text-center capitalize "
+                        className="sm:text-[40px] text-3xl lg:text-6xl text-center capitalize leading-16"
                     />
-                    <p className="text-center pt-5 text-sm md:text-lg lg:text-2xl capitalize mb-5">I’m sara, a passionate Front-End Developer with 3 years of experience.</p>
+                    <p className="text-center pt-5 text-sm md:text-lg lg:text-2xl capitalize mb-5">I’m sara, a passionate Full-Stack Developer | Frontend-Focused.</p>
                     
                     <Link href="https://github.com/saramedhat258" target="_blank">
                         <MagicButton text="See My Work" icon={<ArrowUpRight />} />
