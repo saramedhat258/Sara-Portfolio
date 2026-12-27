@@ -103,12 +103,23 @@ export const BentoGridItem = ({
                 }
                 {/* description & title for sections */}
                 {id !== 2 &&
-                    <div className={cn(titleClassName, "group-hover/bento:translate-x-2 transition duration-200 relative md:h-full min-h-40 flex flex-col px-5 p-5 lg:p-10")}>
+                    <div className={cn(titleClassName, "group-hover/bento:translate-x-2 transition duration-200 relative md:h-full min-h-44 flex flex-col px-5 p-5 lg:p-10")}>
                         <div className="font-sans font-extralight md:max-w-44  md:text-xs lg:text-base text-sm text-[#C1C2D3] z-10">
                             {description}
                         </div>
-                        <div className="capitalize font-sans text-lg lg:text-3xl max-w-96 font-medium z-10">
-                            {title}
+                        <div className={cn("font-sans text-lg lg:text-2xl xl:text-3xl max-w-96 font-medium z-10", id === 3 && "max-w-[55%] sm:max-w-[60%]")}>
+                            {id === 6 ? (
+                                <>
+                                    <span className="block bg-gradient-to-r from-[#CBACF9] to-[#76b3fa] bg-clip-text text-transparent font-bold">
+                                        Your Vision, My Code
+                                    </span>
+                                    <span className="block mt-1 text-white/95">
+                                        contact me and let’s make it real!
+                                    </span>
+                                </>
+                            ) : (
+                                title
+                            )}
                         </div>
                         {/* handle tech in element 3 */}
                         {id === 3 &&
@@ -150,7 +161,7 @@ export const BentoGridItem = ({
                                     icon={<CopyIcon />}
                                     handleClick={handleCopy}
                                     classes="!bg[#161a31]"
-                                    width="mt-5 w-60"
+                                    width="mt-5 w-full sm:w-60 max-w-full"
                                 />
                             </div>
                         }

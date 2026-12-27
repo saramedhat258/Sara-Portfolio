@@ -4,15 +4,15 @@ import { Button } from "./ui/MovingBorder"
 
 function Experiences() {
     return (
-        <div id="experiences" >
-            <h1 className="text-center sm:text-5xl text-2xl font-medium ">
-                Courses and Experience
+        <section id="experiences" className="py-10">
+            <h1 className="text-center sm:text-5xl text-3xl font-semibold tracking-tight">
+                Courses and <span className="text-purple">Experience</span>
             </h1>
-            <div className="grid lg:grid-cols-4 grid-cols-1 justify-between gap-4  my-10 z-10">
+            <div className="grid lg:grid-cols-4 grid-cols-1 auto-rows-fr gap-5 my-10 z-10">
                 {workExperience.map(work => (
-                    <div className="lg:col-span-2" key={work.id}>
-                        <Button>
-                            <div className="flex w-full gap-8 items-center md:min-h-50 min-h-30 sm:p-10 p-3 ">
+                    <div className="lg:col-span-2 h-full" key={work.id}>
+                        <Button containerClassName="h-full" className="h-full">
+                            <div className="flex w-full gap-5 sm:gap-8 items-center md:min-h-50 min-h-30 sm:p-10 p-3">
                                 <div className="relative sm:w-26 sm:h-26 w-20 h-20 shrink-0">
                                     <Image
                                         src={work.thumbnail}
@@ -30,10 +30,8 @@ function Experiences() {
                         </Button>
                     </div>
                 ))}
-
-
             </div>
-        </div>
+        </section>
     )
 }
 

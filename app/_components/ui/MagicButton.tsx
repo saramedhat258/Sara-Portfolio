@@ -14,7 +14,7 @@ function MagicButton({ text, icon, handleClick, classes, width }: btnProps) {
     const { pending } = useFormStatus()
     return (
         <button
-            className={`relative inline-flex h-12 overflow-hidden rounded-xl p-[1px] ${width ? width : 'w-full md:w-60 '}  `}
+            className={`group relative inline-flex h-12 overflow-hidden rounded-xl p-[1px] ${width ? width : 'w-full md:w-60 '}  `}
             onClick={handleClick}
             disabled={pending}
             type="submit"

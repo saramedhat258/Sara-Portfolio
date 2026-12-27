@@ -34,45 +34,45 @@ setTimeout(() => setShowToast(false), 3500);
     }
 
     return (
-        <div id="contact" className="relative mt-32 mb-20">
-            <div className="text-center flex flex-col gap-5 lg:w-[55%] m-auto ">
-                <h1 className="sm:text-5xl text-2xl font-medium">Ready to take <span className="text-purple">your</span> digital presence to the next level?</h1>
-                <p className="sm:text-xl">Reach out to me today and let&apos;s discuss how I can help you achieve your goals.</p>
+        <section id="contact" className="relative mt-20 sm:mt-32 mb-16 sm:mb-20">
+            <div className="text-center flex flex-col gap-4 sm:gap-5 w-full md:w-3/4 lg:w-[55%] m-auto">
+                <h1 className="sm:text-5xl text-3xl font-semibold tracking-tight">Ready to take <span className="text-purple">your</span> digital presence to the next level?</h1>
+                <p className="text-sm sm:text-lg text-neutral-300">Reach out to me today and let&apos;s discuss how I can help you achieve your goals.</p>
             </div>
 
             <Toast show={showToast} />
-            <form onSubmit={handleSubmit} className="lg:w-[55%] flex flex-col justify-center m-auto mt-14 border border-slate-800 bg-slate-900/[0.7] rounded-2xl py-10">
+            <form onSubmit={handleSubmit} className="w-full md:w-3/4 lg:w-[55%] flex flex-col justify-center m-auto mt-10 sm:mt-14 border border-slate-800 bg-slate-900/[0.7] rounded-2xl py-8 sm:py-10 px-4 sm:px-0">
                 <input
                     type="text"
                     name="name"
                     placeholder="Name"
                     required
-                    className="border border-slate-800 bg-slate-950 rounded-2xl p-3 sm:w-3/4 w-11/12 m-auto my-2 z-10" />
+                    className="border border-slate-800 bg-slate-950 rounded-xl p-3 sm:w-3/4 w-full m-auto my-2 z-10 text-sm sm:text-base focus:outline-none focus:border-purple/60 transition-colors" />
                 <input
                     type="email"
                     placeholder="Email"
                     name="email"
                     required
-                    className="border border-slate-800 bg-slate-950 rounded-2xl p-3 sm:w-3/4 w-11/12 m-auto my-2 z-10" />
+                    className="border border-slate-800 bg-slate-950 rounded-xl p-3 sm:w-3/4 w-full m-auto my-2 z-10 text-sm sm:text-base focus:outline-none focus:border-purple/60 transition-colors" />
                 <input
                     type="tel"
-                    placeholder="phone number"
+                    placeholder="Phone number"
                     name="phone"
                     required
-                    className="border border-slate-800 bg-slate-950 rounded-2xl p-3 sm:w-3/4 w-11/12 m-auto my-2 z-10" />
+                    className="border border-slate-800 bg-slate-950 rounded-xl p-3 sm:w-3/4 w-full m-auto my-2 z-10 text-sm sm:text-base focus:outline-none focus:border-purple/60 transition-colors" />
                 <textarea
                     rows={5}
                     maxLength={550}
-                    placeholder="whats your goal?"
+                    placeholder="What's your goal?"
                     name="message"
                     required
-                    className="border border-slate-800 bg-slate-950 rounded-2xl p-3 sm:w-3/4 w-11/12 m-auto my-2 z-10" />
-                <div className="sm:w-3/4 w-11/12 m-auto mt-3 z-10">
-                    <MagicButton text={isPending ? "sending..." : "submit"} width="w-full" />
+                    className="border border-slate-800 bg-slate-950 rounded-xl p-3 sm:w-3/4 w-full m-auto my-2 z-10 text-sm sm:text-base focus:outline-none focus:border-purple/60 transition-colors" />
+                <div className="sm:w-3/4 w-full m-auto mt-3 z-10">
+                    <MagicButton text={isPending ? "Sending..." : "Submit"} width="w-full" />
                 </div>
             </form>
             <BackgroundBeams/>
-        </div>
+        </section>
     )
 }
 

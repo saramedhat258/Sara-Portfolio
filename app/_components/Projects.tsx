@@ -8,54 +8,60 @@ import Link from 'next/link';
 
 export function Projects() {
     return (
-        <div className='py-10 ' id='projects'>
-            <h1 className='text-center sm:text-5xl text-2xl font-medium '>a small selection of {" "}
+        <section className='py-12 sm:py-16' id='projects'>
+            <h1 className='text-center sm:text-5xl text-3xl font-semibold tracking-tight'>
+                A small selection of{" "}
                 <span className='text-purple'>Recent Projects</span>
             </h1>
             {/* cards */}
-            <div className='py-10 flex flex-wrap gap-10 justify-center items-center'>
+            <div className='py-10 grid grid-cols-1 md:grid-cols-2 auto-rows-fr gap-8 lg:gap-10'>
                 {
                     projects.map(proj => (
-                        <div key={proj.id} className='md:w-[45%] sm:w-3/4 w-11/12'>
-                            <BackgroundGradient className="rounded-[22px] p-5 sm:p-7 bg-white dark:bg-zinc-900">
-                                <Image
-                                    src={proj.img}
-                                    alt={proj.title}
-                                    height="550"
-                                    width="550"
-                                    className="md:min-h-64 rounded-[22px] m-auto"
-                                />
-                                <div className='pt-5 flex flex-col gap-2'>
-                                    <p className='sm:text-3xl text-lg font-medium '>
+                        <div key={proj.id} className='w-full h-full'>
+                            <BackgroundGradient
+                                containerClassName="h-full"
+                                className="h-full flex flex-col rounded-[22px] p-5 sm:p-7 bg-white dark:bg-zinc-900"
+                            >
+                                <div className='w-full overflow-hidden rounded-2xl shrink-0'>
+                                    <Image
+                                        src={proj.img}
+                                        alt={proj.title}
+                                        width={800}
+                                        height={500}
+                                        className="w-full h-auto rounded-2xl"
+                                    />
+                                </div>
+                                <div className='pt-5 flex flex-col gap-2 flex-1'>
+                                    <h2 className='sm:text-2xl lg:text-3xl text-xl font-semibold text-purple tracking-tight'>
                                         {proj.title}
-                                    </p>
-                                    <p className='text-sm sm:text-base text-gray-400'>
+                                    </h2>
+                                    <p className='text-sm sm:text-base text-gray-400 leading-relaxed'>
                                         {proj.des}
                                     </p>
                                 </div>
-                                <div className='flex justify-between items-center h-full pt-5'>
-                                    <div className=' flex items-center justify-center'>
+                                <div className='flex flex-wrap justify-between items-center gap-3 pt-5 mt-auto'>
+                                    <div className='flex items-center'>
                                         {proj?.iconLists.map((icon, index) => (
                                             <div key={index} style={{
-                                                transform: `translateX(-${5 * index + 2}px)`,
+                                                transform: `translateX(-${5 * index}px)`,
                                             }}
-                                                className=' rounded-full border border-white/[0.2] bg-[#161937] p-2 flex items-center justify-center'>
+                                                className='rounded-full border border-white/[0.2] bg-[#161937] p-1.5 sm:p-2 flex items-center justify-center'>
                                                 <Image
                                                     src={icon}
                                                     alt={`icon-${index}`}
-                                                    width={30}
-                                                    height={30}
-                                                    className='sm:w-6 sm:h-6 m-auto w-4 h-4'
+                                                    width={24}
+                                                    height={24}
+                                                    className='sm:w-5 sm:h-5 w-4 h-4 object-contain'
                                                 />
                                             </div>
                                         ))}
                                     </div>
-                                    <div className='flex gap-2 '>
+                                    <div className='flex gap-2 ml-auto'>
                                         {proj.demo &&
                                             <Link href={proj.demo} target='_blank'>
                                                 <MagicButton
                                                     text='Demo'
-                                                    width='w-fit sm:text-base text-sm '
+                                                    width='w-fit sm:text-base text-sm'
                                                 />
                                             </Link>
                                         }
@@ -63,7 +69,7 @@ export function Projects() {
                                             <Link href={proj.github} target='_blank'>
                                                 <MagicButton
                                                     text='Code'
-                                                    width='w-fit sm:text-base text-sm '
+                                                    width='w-fit sm:text-base text-sm'
                                                 />
                                             </Link>
                                         }
@@ -73,9 +79,7 @@ export function Projects() {
                         </div>
                     ))
                 }
-
-
             </div>
-        </div >
+        </section>
     )
 }

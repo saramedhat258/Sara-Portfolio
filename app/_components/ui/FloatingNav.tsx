@@ -56,7 +56,7 @@ export const FloatingNav = ({ navItems, className }: FloatingNavProps) => {
                     duration: 0.2,
                 }}
                 className={cn(
-                    "flex max-w-fit md:min-w-[70vw] lg:min-w-fit fixed z-[5000] top-10 inset-x-0 mx-auto px-10 py-5 rounded-xl border border-black/.1 shadow-[0px_2px_3px_-1px_rgba(0,0,0,0.1),0px_1px_0px_0px_rgba(25,28,33,0.02),0px_0px_0px_1px_rgba(25,28,33,0.08)] items-center justify-center sm:space-x-4 space-x-3",
+                    "flex max-w-[94vw] sm:max-w-fit fixed z-[5000] top-4 sm:top-8 inset-x-0 mx-auto px-3.5 py-2.5 sm:px-7 sm:py-3.5 rounded-xl border border-black/.1 shadow-[0px_2px_3px_-1px_rgba(0,0,0,0.1),0px_1px_0px_0px_rgba(25,28,33,0.02),0px_0px_0px_1px_rgba(25,28,33,0.08)] items-center justify-center gap-2.5 sm:gap-5",
                     className
                 )}
                 style={{
@@ -75,16 +75,16 @@ export const FloatingNav = ({ navItems, className }: FloatingNavProps) => {
                         )}
                     >
                         <span className="">{navItem.icon}</span>
-                        <span className="!cursor-pointer sm:text-sm text-[13px]">{navItem.name}</span>
+                        <span className="!cursor-pointer text-[11px] sm:text-sm whitespace-nowrap">{navItem.name}</span>
                     </a>
                 ))}
                 <a
-                    href="/saracv.pdf"
-                    download="saracv.pdf"
+                    href="/Sara_Fullstack.pdf"
+                    download="Sara_Fullstack.pdf"
                     target="_blank"
-                    className=" flex gap-2 items-center border sm:text-sm text-[13px] font-medium relative border-neutral-200 dark:border-white/[0.2] text-black dark:text-white sm:px-4 px-2 py-2 rounded-full">
+                    className="flex gap-1.5 sm:gap-2 items-center border text-[11px] sm:text-sm font-medium relative border-neutral-200 dark:border-white/[0.2] text-black dark:text-white px-2.5 py-1.5 sm:px-4 sm:py-2 rounded-full whitespace-nowrap shrink-0">
                     <span>CV</span>
-                    <Download size={20} />
+                    <Download className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
                     <span className="absolute inset-x-0 w-1/2 mx-auto -bottom-px bg-gradient-to-r from-transparent via-blue-500 to-transparent  h-px" />
                 </a>
             </motion.div>
