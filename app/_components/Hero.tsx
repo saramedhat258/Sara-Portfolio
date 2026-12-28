@@ -32,12 +32,13 @@ function Hero() {
                     />
                     <p className="text-center pt-5 text-sm md:text-lg lg:text-2xl text-neutral-300   mb-6">I’m Sara, a passionate Full-Stack Developer | Frontend-Focused.</p>
                     
-                    <Link href="https://github.com/saramedhat258" target="_blank">
+                    <Link href="https://github.com/saramedhat258" target="_blank" className="w-72 max-w-[90vw] sm:w-auto">
                         <MagicButton
                             text="See My Work"
                             icon={
                                 <ArrowUpRight className="w-4 h-4 sm:w-[18px] sm:h-[18px] stroke-[2.2] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                             }
+                            width="w-full sm:w-60"
                         />
                     </Link>
                     <div className="flex gap-5 mt-6">

@@ -22,13 +22,13 @@ export function Projects() {
                                 containerClassName="h-full"
                                 className="h-full flex flex-col rounded-[22px] p-5 sm:p-7 bg-white dark:bg-zinc-900"
                             >
-                                <div className='relative w-full aspect-[4/3] md:aspect-[8/5] overflow-hidden rounded-2xl shrink-0'>
+                                <div className='w-full overflow-hidden rounded-2xl shrink-0'>
                                     <Image
                                         src={proj.img}
                                         alt={proj.title}
                                         width={800}
                                         height={500}
-                                        className="w-full h-full object-cover rounded-2xl"
+                                        className="w-full h-auto rounded-2xl"
                                     />
                                 </div>
                                 <div className='pt-4 sm:pt-5 flex flex-col gap-2 md:flex-1'>
@@ -51,7 +51,7 @@ export function Projects() {
                                                     alt={`icon-${index}`}
                                                     width={24}
                                                     height={24}
-                                                    className='sm:w-5 sm:h-5 w-4 h-4 object-contain'
+                                                    className='sm:w-5 sm:h-5 w-[18px] h-[18px] object-contain'
                                                 />
                                             </div>
                                         ))}
